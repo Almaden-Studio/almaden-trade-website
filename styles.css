@@ -255,3 +255,7 @@ strong{font-weight:600}
 .foot-base{padding-top:20px;display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:flex-start}
 .foot-legal{font-size:.755rem;color:rgba(255,255,255,.48);max-width:66ch;margin:0;line-height:1.55}
 .foot-mark{font-family:var(--mono);font-size:.7rem;color:rgba(255,255,255,.42);margin:0;letter-spacing:.03em;white-space:nowrap}
+/* Tablas de servicios sin columna de precio */
+.schedule-sin-monto tr{grid-template-columns:minmax(0,1fr)}
+/* Portada en celular: fondo más oscuro para leer el texto */
+@media (max-width:720px){.hero .wash{background:linear-gradient(180deg,rgba(8,22,56,.80) 0%,rgba(8,22,56,.80) 70%,rgba(8,22,56,.62) 100%)}}

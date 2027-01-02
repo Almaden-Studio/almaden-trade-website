@@ -46,14 +46,7 @@
     <priority>0.9</priority>
   </url>
 
-  <!-- Precios y preguntas frecuentes -->
-  <url>
-    <loc>https://www.almadentrade.com/precios/</loc>
-    <lastmod>2026-08-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+  <!-- Preguntas frecuentes -->
   <url>
     <loc>https://www.almadentrade.com/preguntas/</loc>
     <lastmod>2026-08-25</lastmod>
