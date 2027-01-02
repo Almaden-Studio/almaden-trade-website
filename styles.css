@@ -259,3 +259,6 @@ strong{font-weight:600}
 .schedule-sin-monto tr{grid-template-columns:minmax(0,1fr)}
 /* Portada en celular: fondo más oscuro para leer el texto */
 @media (max-width:720px){.hero .wash{background:linear-gradient(180deg,rgba(8,22,56,.80) 0%,rgba(8,22,56,.80) 70%,rgba(8,22,56,.62) 100%)}}
+/* Línea en inglés del pie */
+.foot-en{margin-top:14px}
+.foot-en a{color:inherit;text-decoration:underline;text-underline-offset:3px}
